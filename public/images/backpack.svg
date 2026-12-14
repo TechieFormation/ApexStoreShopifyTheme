@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgBag" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#242220" />
+      <stop offset="60%" stop-color="#141312" />
+      <stop offset="100%" stop-color="#0a0a09" />
+    </radialGradient>
+    <linearGradient id="corduraFabric" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#383634" />
+      <stop offset="50%" stop-color="#262422" />
+      <stop offset="100%" stop-color="#171615" />
+    </linearGradient>
+    <linearGradient id="leatherPatch" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <filter id="packShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="25" stdDeviation="30" flood-color="#000000" flood-opacity="0.8" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bgBag)" />
+
+  <g filter="url(#packShadow)">
+    <!-- Top Carry Handle -->
+    <path d="M 330 200 C 330 140, 470 140, 470 200" fill="none" stroke="#1f1e1c" stroke-width="26" stroke-linecap="round" />
+    <path d="M 345 190 C 345 150, 455 150, 455 190" fill="none" stroke="url(#leatherPatch)" stroke-width="12" stroke-linecap="round" />
+
+    <!-- Roll-top Fold (Top of Pack) -->
+    <path d="M 260 210 L 540 210 L 520 280 L 280 280 Z" fill="#2d2b29" stroke="#484440" stroke-width="1.5" />
+    <!-- Roll-top Webbing Strap & Fidlock Magnetic Buckle -->
+    <rect x="385" y="195" width="30" height="150" fill="#181716" />
+    <rect x="375" y="270" width="50" height="24" rx="4" fill="#0f172a" stroke="#475569" stroke-width="1.5" />
+    <circle cx="400" cy="282" r="4" fill="#f97316" />
+
+    <!-- Main Pack Body (Cordura 1000D) -->
+    <path d="M 250 280 L 550 280 L 570 780 Q 570 820 530 820 L 270 820 Q 230 820 230 780 Z" fill="url(#corduraFabric)" stroke="#45423e" stroke-width="2" />
+
+    <!-- Side Compression Straps -->
+    <!-- Left Strap -->
+    <rect x="220" y="420" width="35" height="14" rx="2" fill="#181716" />
+    <rect x="220" y="580" width="35" height="14" rx="2" fill="#181716" />
+    <!-- Right Strap -->
+    <rect x="545" y="420" width="35" height="14" rx="2" fill="#181716" />
+    <rect x="545" y="580" width="35" height="14" rx="2" fill="#181716" />
+
+    <!-- Front Zipper Pocket Panel -->
+    <path d="M 280 430 L 520 430 L 520 740 L 280 740 Z" fill="#22201e" stroke="#3d3a36" stroke-width="1.5" rx="10" />
+    
+    <!-- Waterproof YKK AquaGuard Zipper Line -->
+    <line x1="300" y1="460" x2="500" y2="460" stroke="#0a0a0a" stroke-width="6" stroke-linecap="round" />
+    <circle cx="330" cy="460" r="6" fill="#f97316" />
+
+    <!-- Cordura Heritage Leather Diamond Lash Tab (Pig Snout) -->
+    <g transform="translate(400, 560)">
+      <polygon points="0,-35 35,0 0,35 -35,0" fill="url(#leatherPatch)" stroke="#542308" stroke-width="1.5" />
+      <rect x="-16" y="-12" width="10" height="24" rx="2" fill="#181716" />
+      <rect x="6" y="-12" width="10" height="24" rx="2" fill="#181716" />
+    </g>
+
+    <!-- Brand Patch Bottom Left -->
+    <rect x="300" y="690" width="80" height="24" rx="3" fill="#141312" stroke="#383531" stroke-width="1" />
+    <text x="340" y="706" fill="#f97316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="900" letter-spacing="2" text-anchor="middle">ARKTECH</text>
+
+    <!-- Bottom Reinforced Base (Ballistic Nylon) -->
+    <path d="M 235 770 L 565 770 L 550 820 Q 530 820 530 820 L 270 820 Q 245 820 235 770 Z" fill="#131211" stroke="#33302b" stroke-width="1" />
+  </g>
+
+  <!-- Badges -->
+  <g transform="translate(60, 910)">
+    <rect x="0" y="0" width="140" height="30" rx="15" fill="rgba(249, 115, 22, 0.15)" stroke="#f97316" stroke-width="1" />
+    <circle cx="16" cy="15" r="4" fill="#f97316" />
+    <text x="28" y="19" fill="#fed7aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">1000D CORDURA</text>
+  </g>
+
+  <g transform="translate(620, 910)">
+    <text x="120" y="14" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" text-anchor="end">28L MODULAR</text>
+    <text x="120" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" text-anchor="end">Fidlock Magnetic Hardware</text>
+  </g>
+</svg>

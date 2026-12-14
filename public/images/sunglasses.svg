@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGlasses" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#28221e" />
+      <stop offset="60%" stop-color="#14110e" />
+      <stop offset="100%" stop-color="#080705" />
+    </radialGradient>
+    <linearGradient id="polarizedLens" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#1e293b" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="titaniumGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="30%" stop-color="#ca8a04" />
+      <stop offset="70%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#854d0e" />
+    </linearGradient>
+    <filter id="glassesShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="25" stdDeviation="30" flood-color="#000000" flood-opacity="0.8" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bgGlasses)" />
+
+  <!-- Pedestal Glow -->
+  <ellipse cx="400" cy="620" rx="300" ry="40" fill="#000000" opacity="0.6" filter="blur(15px)" />
+
+  <g filter="url(#glassesShadow)">
+    <!-- Folded Temples (Arms) In Perspective -->
+    <path d="M 120 460 Q 180 430 230 460" fill="none" stroke="url(#titaniumGold)" stroke-width="4" stroke-linecap="round" />
+    <path d="M 680 460 Q 620 430 570 460" fill="none" stroke="url(#titaniumGold)" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Top Brow Bar (Aviator Double Bridge) -->
+    <path d="M 270 430 Q 400 415 530 430" fill="none" stroke="url(#titaniumGold)" stroke-width="5" stroke-linecap="round" />
+    <!-- Lower Nose Bridge -->
+    <path d="M 360 480 Q 400 470 440 480" fill="none" stroke="url(#titaniumGold)" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Left Lens & Teardrop Frame -->
+    <g>
+      <!-- Teardrop Lens Shape -->
+      <path d="M 230 440 Q 360 440 365 480 Q 375 580 320 630 Q 245 665 195 590 Q 170 515 230 440 Z" fill="url(#polarizedLens)" stroke="url(#titaniumGold)" stroke-width="5" />
+      <!-- Polarized Glare Reflection Gradient -->
+      <path d="M 220 460 Q 310 460 330 520 L 310 560 Q 230 490 205 480 Z" fill="#ffffff" opacity="0.2" />
+    </g>
+
+    <!-- Right Lens & Teardrop Frame -->
+    <g>
+      <!-- Teardrop Lens Shape -->
+      <path d="M 570 440 Q 440 440 435 480 Q 425 580 480 630 Q 555 665 605 590 Q 630 515 570 440 Z" fill="url(#polarizedLens)" stroke="url(#titaniumGold)" stroke-width="5" />
+      <!-- Polarized Glare Reflection Gradient -->
+      <path d="M 580 460 Q 490 460 470 520 L 490 560 Q 570 490 595 480 Z" fill="#ffffff" opacity="0.2" />
+    </g>
+
+    <!-- Clear Silicone Nose Pads -->
+    <ellipse cx="372" cy="510" rx="4" ry="9" fill="#ffffff" opacity="0.7" stroke="#eab308" stroke-width="1" />
+    <ellipse cx="428" cy="510" rx="4" ry="9" fill="#ffffff" opacity="0.7" stroke="#eab308" stroke-width="1" />
+
+    <!-- Hinge Screws -->
+    <circle cx="178" cy="460" r="3.5" fill="#ca8a04" />
+    <circle cx="622" cy="460" r="3.5" fill="#ca8a04" />
+  </g>
+
+  <!-- Badges -->
+  <g transform="translate(60, 910)">
+    <rect x="0" y="0" width="140" height="30" rx="15" fill="rgba(234, 179, 8, 0.15)" stroke="#eab308" stroke-width="1" />
+    <circle cx="16" cy="15" r="4" fill="#eab308" />
+    <text x="28" y="19" fill="#fef08a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">JAPAN TITANIUM</text>
+  </g>
+
+  <g transform="translate(620, 910)">
+    <text x="120" y="14" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" text-anchor="end">18 GRAMS</text>
+    <text x="120" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" text-anchor="end">CR-39 Polarized Cat-3</text>
+  </g>
+</svg>

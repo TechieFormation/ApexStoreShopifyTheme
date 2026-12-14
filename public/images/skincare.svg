@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgSkincare" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#142c23" />
+      <stop offset="60%" stop-color="#0c1a15" />
+      <stop offset="100%" stop-color="#060c0a" />
+    </radialGradient>
+    <linearGradient id="amberGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" stop-opacity="0.95" />
+      <stop offset="25%" stop-color="#b45309" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#d97706" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#451a03" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="nectarSerum" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="goldCap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ca8a04" />
+      <stop offset="50%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#854d0e" />
+    </linearGradient>
+    <filter id="bottleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="25" stdDeviation="30" flood-color="#000000" flood-opacity="0.8" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bgSkincare)" />
+
+  <!-- Botanical Background Elements (Subtle Organic Leaves) -->
+  <g opacity="0.08" stroke="#10b981" stroke-width="2" fill="none">
+    <path d="M 150 200 Q 250 150 350 250 Q 250 350 150 200 Z" />
+    <path d="M 650 750 Q 550 800 450 700 Q 550 600 650 750 Z" />
+  </g>
+
+  <!-- Pedestal Reflection -->
+  <ellipse cx="400" cy="850" rx="220" ry="30" fill="#030705" />
+  <ellipse cx="400" cy="840" rx="160" ry="18" fill="#065f46" opacity="0.2" filter="blur(10px)" />
+
+  <!-- Dropper Bottle Artwork -->
+  <g filter="url(#bottleGlow)">
+    <!-- Rubber Dropper Bulb (Top) -->
+    <path d="M 360 210 Q 360 140 400 140 Q 440 140 440 210 Z" fill="#1c1917" stroke="#292524" stroke-width="2" />
+
+    <!-- Gold Collar Cap -->
+    <rect x="345" y="210" width="110" height="45" rx="5" fill="url(#goldCap)" stroke="#78350f" stroke-width="1.5" />
+    <line x1="345" y1="230" x2="455" y2="230" stroke="#713f12" stroke-width="1" />
+
+    <!-- Glass Neck -->
+    <rect x="360" y="255" width="80" height="40" fill="url(#amberGlass)" />
+
+    <!-- Main Amber Glass Body -->
+    <path d="M 360 295 L 300 370 Q 280 400 280 450 L 280 770 Q 280 810 320 810 L 480 810 Q 520 810 520 770 L 520 450 Q 520 400 500 370 L 440 295 Z" fill="url(#amberGlass)" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.3" />
+
+    <!-- Liquid Serum Contents Inside Bottle -->
+    <path d="M 292 480 Q 400 460 508 480 L 508 765 Q 508 798 475 798 L 325 798 Q 292 798 292 765 Z" fill="url(#nectarSerum)" opacity="0.85" />
+
+    <!-- Pipette Glass Tube Inside Serum -->
+    <rect x="393" y="260" width="14" height="480" rx="3" fill="#ffffff" opacity="0.3" />
+    <path d="M 393 740 L 400 770 L 407 740 Z" fill="#ffffff" opacity="0.3" />
+
+    <!-- Bottle Label (Matte Off-White Minimalist) -->
+    <rect x="310" y="490" width="180" height="230" rx="8" fill="#fafaf9" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.15))" />
+
+    <!-- Label Typography -->
+    <text x="400" y="535" fill="#065f46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="900" letter-spacing="2" text-anchor="middle">FLORA ORGANICS</text>
+    <line x1="350" y1="550" x2="450" y2="550" stroke="#d6d3d1" stroke-width="1" />
+    
+    <text x="400" y="585" fill="#1c1917" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" text-anchor="middle">RADIANCE</text>
+    <text x="400" y="605" fill="#1c1917" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" text-anchor="middle">NECTAR</text>
+
+    <text x="400" y="640" fill="#78716c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" letter-spacing="1" text-anchor="middle">BAKUCHIOL + SQUALANE</text>
+    
+    <circle cx="400" cy="675" r="14" fill="#ecfdf5" stroke="#10b981" stroke-width="1" />
+    <text x="400" y="679" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="800" text-anchor="middle">BIO</text>
+
+    <text x="400" y="706" fill="#a8a29e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8" text-anchor="middle">50 ML / 1.7 FL. OZ.</text>
+
+    <!-- Glass Bottle Reflection Highlight -->
+    <path d="M 300 450 L 300 750" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.4" />
+  </g>
+
+  <!-- Badges -->
+  <g transform="translate(60, 910)">
+    <rect x="0" y="0" width="130" height="30" rx="15" fill="rgba(16, 185, 129, 0.15)" stroke="#10b981" stroke-width="1" />
+    <circle cx="16" cy="15" r="4" fill="#10b981" />
+    <text x="28" y="19" fill="#a7f3d0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">CLEAN BEAUTY</text>
+  </g>
+
+  <g transform="translate(620, 910)">
+    <text x="120" y="14" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" text-anchor="end">100% ORGANIC</text>
+    <text x="120" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" text-anchor="end">Cold-Pressed Elixir</text>
+  </g>
+</svg>

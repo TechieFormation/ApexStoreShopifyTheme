@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <radialGradient id="studioLight" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2a2e39" />
+      <stop offset="50%" stop-color="#181a20" />
+      <stop offset="100%" stop-color="#0e1015" />
+    </radialGradient>
+    <linearGradient id="fabricOnyx" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c3038" />
+      <stop offset="50%" stop-color="#1b1d22" />
+      <stop offset="100%" stop-color="#121317" />
+    </linearGradient>
+    <linearGradient id="ribbedHem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23262d" />
+      <stop offset="100%" stop-color="#15171b" />
+    </linearGradient>
+    <linearGradient id="hoodInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c0d10" />
+      <stop offset="100%" stop-color="#1a1c22" />
+    </linearGradient>
+    <linearGradient id="accentIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="25" stdDeviation="30" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="800" height="1000" fill="url(#studioLight)" />
+  
+  <!-- Subtle Grid Texture -->
+  <g opacity="0.04" stroke="#ffffff" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="1000" />
+    <line x1="300" y1="0" x2="300" y2="1000" />
+    <line x1="500" y1="0" x2="500" y2="1000" />
+    <line x1="700" y1="0" x2="700" y2="1000" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="0" y1="600" x2="800" y2="600" />
+    <line x1="0" y1="800" x2="800" y2="800" />
+  </g>
+
+  <!-- Lighting Pedestal Glow -->
+  <ellipse cx="400" cy="860" rx="260" ry="40" fill="#000000" opacity="0.5" filter="blur(20px)" />
+
+  <!-- Main Hoodie Artwork -->
+  <g filter="url(#dropShadow)">
+    <!-- Sleeves Base -->
+    <path d="M 230 290 L 110 520 L 170 550 L 255 390 Z" fill="#1b1d22" />
+    <path d="M 570 290 L 690 520 L 630 550 L 545 390 Z" fill="#16181d" />
+
+    <!-- Sleeve Cuffs -->
+    <rect x="106" y="515" width="66" height="30" rx="4" transform="rotate(27 106 515)" fill="url(#ribbedHem)" stroke="#383c46" stroke-width="1" />
+    <rect x="626" y="542" width="66" height="30" rx="4" transform="rotate(-27 626 542)" fill="url(#ribbedHem)" stroke="#383c46" stroke-width="1" />
+
+    <!-- Torso Body -->
+    <path d="M 240 280 Q 400 300 560 280 L 545 740 L 255 740 Z" fill="url(#fabricOnyx)" stroke="#333742" stroke-width="1.5" />
+
+    <!-- Ribbed Bottom Hem -->
+    <rect x="253" y="738" width="294" height="42" rx="6" fill="url(#ribbedHem)" stroke="#3a3e4a" stroke-width="1.5" />
+    <!-- Ribbing Lines -->
+    <g stroke="#262931" stroke-width="1.5" opacity="0.6">
+      <line x1="280" y1="740" x2="280" y2="780" />
+      <line x1="310" y1="740" x2="310" y2="780" />
+      <line x1="340" y1="740" x2="340" y2="780" />
+      <line x1="370" y1="740" x2="370" y2="780" />
+      <line x1="400" y1="740" x2="400" y2="780" />
+      <line x1="430" y1="740" x2="430" y2="780" />
+      <line x1="460" y1="740" x2="460" y2="780" />
+      <line x1="490" y1="740" x2="490" y2="780" />
+      <line x1="520" y1="740" x2="520" y2="780" />
+    </g>
+
+    <!-- Kangaroo Pocket -->
+    <path d="M 285 550 L 330 520 L 470 520 L 515 550 L 505 690 L 295 690 Z" fill="#22252c" stroke="#363a45" stroke-width="1.5" />
+    <path d="M 330 520 L 330 690" stroke="#1d1f25" stroke-width="1" stroke-dasharray="3,3" />
+    <path d="M 470 520 L 470 690" stroke="#1d1f25" stroke-width="1" stroke-dasharray="3,3" />
+
+    <!-- Hood Behind & Collar -->
+    <!-- Inside Hood -->
+    <path d="M 310 240 Q 400 130 490 240 Q 400 290 310 240 Z" fill="url(#hoodInner)" />
+    <!-- Outer Hood Folds -->
+    <path d="M 300 245 Q 400 115 500 245 Q 460 210 400 210 Q 340 210 300 245 Z" fill="#262932" stroke="#3b3f4c" stroke-width="1.5" />
+
+    <!-- Drawstrings -->
+    <path d="M 360 270 Q 355 380 345 440" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round" fill="none" />
+    <rect x="341" y="440" width="8" height="18" rx="2" fill="#94a3b8" />
+
+    <path d="M 440 270 Q 445 370 455 435" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round" fill="none" />
+    <rect x="451" y="435" width="8" height="18" rx="2" fill="#94a3b8" />
+
+    <!-- Minimalist Brand Label on Chest -->
+    <rect x="365" y="380" width="70" height="20" rx="3" fill="#111317" stroke="#31353f" stroke-width="1" />
+    <text x="400" y="394" fill="#818cf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="900" letter-spacing="2.5" text-anchor="middle">APEX</text>
+  </g>
+
+  <!-- Editorial Typography & Badges -->
+  <g transform="translate(60, 910)">
+    <rect x="0" y="0" width="130" height="30" rx="15" fill="rgba(99, 102, 241, 0.15)" stroke="#6366f1" stroke-width="1" />
+    <circle cx="16" cy="15" r="4" fill="#6366f1" />
+    <text x="28" y="19" fill="#c7d2fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">HEAVYWEIGHT</text>
+  </g>
+
+  <g transform="translate(620, 910)">
+    <text x="120" y="14" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" text-anchor="end">480 GSM</text>
+    <text x="120" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" text-anchor="end">French Terry Organic</text>
+  </g>
+</svg>

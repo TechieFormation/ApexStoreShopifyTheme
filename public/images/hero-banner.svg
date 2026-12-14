@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%">
+  <defs>
+    <radialGradient id="editorialLight" cx="40%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </radialGradient>
+    <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="goldBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#editorialLight)" />
+
+  <!-- Diagonal Architectural Geometry Lines -->
+  <g stroke="rgba(255, 255, 255, 0.05)" stroke-width="1.5">
+    <line x1="0" y1="0" x2="1600" y2="900" />
+    <line x1="0" y1="300" x2="1600" y2="900" />
+    <line x1="400" y1="0" x2="1600" y2="600" />
+    <line x1="0" y1="900" x2="1600" y2="0" />
+  </g>
+
+  <!-- Glowing Pedestal Light Center -->
+  <circle cx="950" cy="450" r="350" fill="#4338ca" opacity="0.15" filter="blur(60px)" />
+  <ellipse cx="950" cy="720" rx="450" ry="80" fill="#000000" opacity="0.7" />
+
+  <!-- Central Silhouette Model & Silhouette Pedestal -->
+  <g transform="translate(750, 180)">
+    <!-- Architectural Arches -->
+    <path d="M 50 550 L 50 150 A 150 150 0 0 1 350 150 L 350 550 Z" fill="none" stroke="url(#neonGradient)" stroke-width="2" opacity="0.6" />
+    <path d="M 90 550 L 90 180 A 110 110 0 0 1 310 180 L 310 550 Z" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+
+    <!-- Minimalist Streetwear Silhouette -->
+    <!-- Head / Hood Profile -->
+    <path d="M 180 160 Q 200 130 220 160 Q 240 200 200 230 Q 160 200 180 160 Z" fill="#312e81" />
+    <!-- Coat / Cape Floating Drape -->
+    <path d="M 140 230 L 260 230 L 340 540 L 60 540 Z" fill="url(#neonGradient)" opacity="0.25" />
+    <path d="M 160 230 L 240 230 L 300 520 L 100 520 Z" fill="#090d16" stroke="#4f46e5" stroke-width="2" />
+  </g>
+
+  <!-- High-End Editorial Typography Overlay -->
+  <g transform="translate(140, 360)">
+    <text x="0" y="0" fill="#818cf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="900" letter-spacing="4">AUTUMN / WINTER 2026</text>
+    <text x="0" y="80" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="76" font-weight="900" letter-spacing="-2">FUTURE FORM</text>
+    <text x="0" y="140" fill="rgba(255, 255, 255, 0.6)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400">Architectural silhouettes, raw organic textures, and technical luxury.</text>
+  </g>
+</svg>
